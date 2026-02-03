@@ -1,0 +1,222 @@
+.home-page {
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+  padding: 0;
+  margin: 0;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #ff6b6b, #f06595);
+  color: white;
+  border-radius: 0 0 40px 40px;
+  text-align: center;
+}
+
+.hero-text {
+  max-width: 500px;
+  margin: 20px;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+.hero-text span {
+  color: #fffbea;
+  font-weight: 700;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.hero-text button {
+  background-color: #fff;
+  color: #ff6b6b;
+  border: none;
+  padding: 12px 28px;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-text button:hover {
+  background-color: #ffe3e3;
+}
+
+.hero-img img.gym-logo {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  border: 5px solid #fff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.programs {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+}
+
+.programs h2 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.program-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.program-card {
+  width: 280px;
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.program-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.program-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.program-card h3 {
+  margin: 12px 0 6px;
+  color: #ff6b6b;
+  font-size: 1.2rem;
+}
+
+.program-card p {
+  font-size: 0.9rem;
+  color: #666;
+  padding: 0 15px;
+  margin-bottom: 10px;
+}
+
+.program-card span {
+  display: block;
+  margin-bottom: 15px;
+  color: #888;
+  font-size: 0.85rem;
+}
+.trainers {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #fff;
+}
+
+.trainers h2 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.trainer-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.trainer-card {
+  width: 250px;
+  background: #fafafa;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.trainer-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+}
+
+.trainer-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #ff6b6b;
+  margin-top: 10px;
+}
+
+.trainer-card h3 {
+  margin: 15px 0 6px;
+  font-size: 1.1rem;
+  color: #ff6b6b;
+}
+
+.trainer-card p {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.cta {
+  background: linear-gradient(135deg, #ff6b6b, #f06595);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 40px 40px 0 0;
+}
+
+.cta h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.cta p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.cta button {
+  background-color: #fff;
+  color: #ff6b6b;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.cta button:hover {
+  background-color: #ffe3e3;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .program-card, .trainer-card {
+    width: 90%;
+  }
+
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+}

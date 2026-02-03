@@ -1,0 +1,99 @@
+<div class="join-page">
+  <h2>Join Fit Nation Gym</h2>
+  <p>Fill out the form below to start your fitness journey today.</p>
+
+  <form #joinForm="ngForm" (ngSubmit)="submitForm(joinForm)" novalidate>
+    
+    <div class="form-group">
+      <label>Full Name</label>
+      <input
+        type="text"
+        name="name"
+        [(ngModel)]="member.name"
+        required
+        minlength="3"
+        #name="ngModel"
+        placeholder="Enter your full name"
+      />
+      <div class="error" *ngIf="name.invalid && name.touched">
+        <small *ngIf="name.errors?.['required']">Name is required.</small>
+        <small *ngIf="name.errors?.['minlength']">At least 3 characters.</small>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label>Email</label>
+      <input
+        type="email"
+        name="email"
+        [(ngModel)]="member.email"
+        required
+        email
+        #email="ngModel"
+        placeholder="Enter your email"
+      />
+      <div class="error" *ngIf="email.invalid && email.touched">
+        <small *ngIf="email.errors?.['required']">Email is required.</small>
+        <small *ngIf="email.errors?.['email']">Enter a valid email.</small>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label>Contact Number</label>
+      <input
+        type="tel"
+        name="phone"
+        [(ngModel)]="member.phone"
+        required
+        pattern="^[0-9]{10}$"
+        #phone="ngModel"
+        placeholder="Enter your 10-digit number"
+      />
+      <div class="error" *ngIf="phone.invalid && phone.touched">
+        <small *ngIf="phone.errors?.['required']">Phone number is required.</small>
+        <small *ngIf="phone.errors?.['pattern']">Must be 10 digits.</small>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label>Address</label>
+      <textarea
+        name="address"
+        [(ngModel)]="member.address"
+        required
+        minlength="5"
+        #address="ngModel"
+        placeholder="Enter your address"
+      ></textarea>
+      <div class="error" *ngIf="address.invalid && address.touched">
+        <small *ngIf="address.errors?.['required']">Address is required.</small>
+        <small *ngIf="address.errors?.['minlength']">At least 5 characters.</small>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label>Payment Method</label>
+      <select
+        name="payment"
+        [(ngModel)]="member.payment"
+        required
+        #payment="ngModel"
+      >
+        <option value="">Select Payment Method</option>
+        <option value="credit">Credit Card</option>
+        <option value="debit">Debit Card</option>
+        <option value="upi">UPI</option>
+        <option value="cash">Cash</option>
+      </select>
+      <div class="error" *ngIf="payment.invalid && payment.touched">
+        <small>Please select a payment method.</small>
+      </div>
+    </div>
+
+    <button type="submit" [disabled]="joinForm.invalid">Join Now</button>
+  </form>
+
+  <div class="success" *ngIf="submitted">
+    🎉 Thank you for joining Fit Nation Gym! We’ll contact you soon.
+  </div>
+</div>

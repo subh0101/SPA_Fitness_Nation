@@ -1,0 +1,44 @@
+<div class="home-page">
+  
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Welcome to <span>Fit Nation Gym</span></h1>
+      <p>Transform your body and mind with our expert trainers and modern facilities.</p>
+      <button routerLink="/join">Join Now</button>
+
+    </div>
+    <div class="hero-img">
+      <img class="gym-logo" src="https://cdn.vectorstock.com/i/1000v/42/27/bodybuilder-male-figure-icon-gym-logo-template-vector-46454227.jpg" alt="Gym Logo">
+    </div>
+  </section>
+
+  <section class="programs">
+    <h2>Our Programs</h2>
+    <div class="program-list">
+      <div class="program-card" *ngFor="let program of programs">
+        <img [src]="program.img" [alt]="program.title">
+        <h3>{{ program.title }}</h3>
+        <p>{{ program.description }}</p>
+        <span>{{ program.duration }}</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="trainers">
+    <h2>Meet Our Trainers</h2>
+    <div class="trainer-list">
+      <div class="trainer-card" *ngFor="let t of trainers">
+        <img [src]="t.img" [alt]="t.name">
+        <h3>{{ t.name }}</h3>
+        <p>{{ t.specialty }}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Start Your Fitness Journey Today!</h2>
+    <p>Join us and make your health a priority. Your future self will thank you.</p>
+    <button (click)="openSignup()">Get Started</button>
+  </section>
+
+</div>

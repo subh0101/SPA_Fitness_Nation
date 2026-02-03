@@ -1,0 +1,11 @@
+/* App root styling */
+nav {
+  text-align: center;
+  margin: 20px;
+}
+a {
+  text-decoration: none;
+  margin: 0 10px;
+  color: #ff4500;
+  font-weight: bold;
+}
